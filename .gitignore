@@ -1,0 +1,25 @@
+# Build output
+/build/
+
+# Raw art dump (assets/ already holds the game-ready copies)
+/graphic/
+
+# Empty placeholder
+/libs/
+
+# Local working notes / orchestration (kept out of the public repo)
+/.claude/
+CLAUDE.md
+GEMINI.md
+
+# Compiled artifacts
+*.exe
+*.dll
+*.o
+*.obj
+
+# OS / editor cruft
+.DS_Store
+__MACOSX/
+Thumbs.db
+*.swp
